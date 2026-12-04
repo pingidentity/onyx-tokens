@@ -57,6 +57,10 @@ Use these tokens in the `sx` prop for consistent spacing:
 
 ## Font Sizes
 
+> Measurement values are px numbers calculated from the rem values in the Onyx
+> design source at a 16px root (e.g. `font-size.avatar.md` is `1.2rem` → `19.2px`).
+> `line-height` and `font-weight` are unitless.
+
 | Token | Value |
 |-------|-------|
 | `label` | 15px |

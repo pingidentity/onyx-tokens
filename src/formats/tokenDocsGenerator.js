@@ -151,6 +151,10 @@ ${tableHeader()}`;
 
 ## Font Sizes
 
+> Measurement values are px numbers calculated from the rem values in the Onyx
+> design source at a 16px root (e.g. \`font-size.avatar.md\` is \`1.2rem\` → \`19.2px\`).
+> \`line-height\` and \`font-weight\` are unitless.
+
 ${tableHeader()}`;
 
   // Base font sizes
