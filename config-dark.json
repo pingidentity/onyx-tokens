@@ -25,7 +25,8 @@
         "destination": "onyx-dark-tokens.css",
         "format": "css/variables",
         "options": {
-          "outputReferences": true
+          "outputReferences": true,
+          "selector": "[data-theme=\"dark\"]"
         }
       }]
     },
