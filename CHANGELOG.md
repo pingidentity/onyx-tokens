@@ -1,3 +1,18 @@
+## 0.46.0-alpha.0 (2026-12-04)
+
+### 🚀 Features
+
+- **storybook-docs:** add Onyx Tokens docs section consumed by the Astro storybook
+
+### 🩹 Fixes
+
+- **astro:** [UXE-9153] update uuid to 14.x to remediate CVE-2026-41907
+
+### ❤️  Thank You
+
+- Elijah Cooper
+- Eshant Monga
+
 ## 0.45.0 (2026-11-19)
 
 This was a version bump only for onyx-tokens to align it with other projects, there were no code changes.
