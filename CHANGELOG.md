@@ -1,3 +1,13 @@
+## 0.46.1-alpha.0 (2026-12-10)
+
+### 🩹 Fixes
+
+- **onyx-tokens:** move style-dictionary to devDependencies (UXE-9195)
+
+### ❤️  Thank You
+
+- Eshant Monga
+
 ## 0.46.0 (2026-12-04)
 
 This was a version bump only for onyx-tokens to align it with other projects, there were no code changes.
